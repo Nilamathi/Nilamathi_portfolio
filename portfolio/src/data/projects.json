@@ -1,0 +1,50 @@
+
+[
+  {
+    "title": "Food Delivery Application",
+    "imageSrc": "projects/foodDelivery.png",
+    "description": "A full-stack food delivery application where users can browse food items, add products to cart, place orders and make online payments.",
+    "skills": ["React", "Node.js", "Express.js", "MongoDB"],
+    "source": "https://github.com/Nilamathi/tomato",
+    "liveDemo": "https://tomato-frontend-0zkc.onrender.com"
+  },
+  {
+    "title": "Agrolyzer – Digital Farm Management Portal",
+    "imageSrc": "projects/agrolyzer.png",
+    "description": "A digital farm management portal designed for monitoring Maximum Residue Limits (MRL) and Antimicrobial Usage (AMU).",
+    "skills": ["Web Development", "Farm Management", "MRL Monitoring", "AMU Monitoring"],
+    "source": "https://github.com/Nilamathi/v0-agrolyze-portal",
+    "liveDemo": "https://vercel.com/nila4825990-9294s-projects/v0-agrolyze-portal"
+  },
+  {
+    "title": "DiaMark – Diabetes Risk Detection",
+    "imageSrc": "projects/diamark.png",
+    "description": "A machine learning-based diabetes risk detection project using dermatoglyphic fingerprint features, XGBoost and fuzzy logic for explainable results.",
+    "skills": ["Python", "Machine Learning", "XGBoost", "Fuzzy Logic"],
+    "source": "https://github.com/Nilamathi/_Diamark.git"
+  },
+  {
+    "title": "GradConnect",
+    "imageSrc": "projects/gradconnect.png",
+    "description": "A student-focused platform concept that brings courses, jobs, internships and career guidance resources together.",
+    "skills": ["UI/UX Design", "Figma", "Wireframing", "Prototyping"],
+    "source": "https://www.figma.com/design/UmxgWICUV7t4COXBvRf9CJ?node-id=0-1",
+    "linkText": "View Design"
+  },
+  {
+    "title": "Smart Umbrella",
+    "imageSrc": "projects/smartUmbrella.png",
+    "description": "A smart umbrella interface design created to present the concept through a clear and user-friendly experience.",
+    "skills": ["UI/UX Design", "Figma", "Wireframing", "Prototyping"],
+    "source": "https://www.figma.com/design/SRQaHsmUSV5KL7QYdGMZnF?node-id=0-1",
+    "linkText": "View Design"
+  },
+  {
+    "title": "TrafficIQ",
+    "imageSrc": "projects/trafficIQ.png",
+    "description": "A smart traffic management system designed to optimize traffic flow and reduce congestion.",
+    "skills": ["UI/UX Design", "Figma", "Wireframing", "Prototyping"],
+    "source": "https://www.figma.com/design/IgQ2mG4AHhEzDHkS1uSwiY?node-id=0-1",
+    "linkText": "View Design"
+  }
+]
